@@ -1,0 +1,2 @@
+python-telegram-bot[webhooks]==21.10
+pymongo==4.10.1
